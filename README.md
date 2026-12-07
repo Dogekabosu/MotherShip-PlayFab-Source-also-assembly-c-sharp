@@ -1,3 +1,3 @@
-# find vulns for me this shit is ass 
-Fuck Playfab.
+# DOGE ON TOP  
+
 ![alt text](<Screenshot 2026-12-01 211614.png>)
